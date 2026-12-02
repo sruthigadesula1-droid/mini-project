@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Startup Landing Page</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8ef;
+    color: #333;
+}
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #f07818;
+}
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+}
+nav a:hover {
+    color: #f07818;
+}
+/* Hero Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 8%;
+    background: linear-gradient(135deg, #f07818, #ffb347);
+    color: white;
+}
+.hero-content {
+    max-width: 550px;
+}
+.hero h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+.btn {
+    background: white;
+    color: #e66b10;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+.btn:hover {
+    background: #333;
+    color: white;
+}
+.hero-image {
+    font-size: 150px;
+}
+/* Features */
+.features {
+    padding: 70px 8%;
+    text-align: center;
+}
+.features h2 {
+    font-size: 35px;
+    margin-bottom: 40px;
+    color: #e66b10;
+}
+.cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    width: 280px;
+    box-shadow: 0 5px 20px #f0781820;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.card h3 {
+    margin: 15px 0;
+    color: #e66b10;
+}
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+.icon {
+    font-size: 45px;
+}
+/* Footer */
+footer {
+    background: #8a3900;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+/* Mobile Responsive */
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 8px;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+    .hero h1 {
+        font-size: 36px;
+    }
+    .hero-image {
+        font-size: 100px;
+    }
+}
+</style>
+</head>
+<body>
+<nav>
+    <div class="logo">StartUp.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Build Your Dream Startup</h1>
+        <p>
+            Turn your innovative ideas into reality.
+            Grow your business with smart solutions,
+            creative technology and powerful tools.
+        </p>
+        <a href="#features" class="btn">Get Started →</a>
+    </div>
+    <div class="hero-image">🚀</div>
+</section>
+<section class="features" id="features">
+    <h2>Why Choose Us?</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="icon">💡</div>
+            <h3>Creative Ideas</h3>
+            <p>Discover innovative ideas and solutions to grow your startup business.</p>
+        </div>
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Fast Growth</h3>
+            <p>Use modern technology to improve productivity and business growth.</p>
+        </div>
+        <div class="card">
+            <div class="icon">🌎</div>
+            <h3>Global Reach</h3>
+            <p>Connect with customers around the world and expand your business.</p>
+        </div>
+    </div>
+</section>
+<footer id="contact">
+    <p>© 2026 StartUp. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
